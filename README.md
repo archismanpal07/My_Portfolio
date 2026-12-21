@@ -27,9 +27,13 @@ A single page portfolio showcasing my background, technical interests, activitie
 - Mobile friendly layout
 - Semantic HTML and beginner friendly comments
 
-## Skills & interests
+## Tech stack
 
-Backend Development · APIs · Databases · AI/ML · Open-Source · Problem-Solving · UI Prototyping · Shell Scripting
+| Category | Technologies |
+| --- | --- |
+| Languages | Python, HTML, CSS, JavaScript |
+| Databases | MySQL |
+| Tools | Git, GitHub, Linux, VS Code |
 
 ## Project structure
 

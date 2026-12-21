@@ -218,3 +218,13 @@ section:hover, .skills li:hover {
   gap: 0.5rem;
   margin-top: 0.75rem;
 }
+
+/* Group the technologies under clear labels. */
+.stack h3 {
+  font-size: 1rem;
+  margin: 1rem 0 0.4rem;
+}
+
+.stack .skills {
+  margin-top: 0;
+}
