@@ -30,9 +30,8 @@ A single page portfolio showcasing my background, technical interests, activitie
 
 | Category | Technologies |
 | --- | --- |
-| Languages | Python, HTML, CSS, JavaScript |
-| Databases | MySQL |
-| Tools | Git, GitHub, Linux, VS Code |
+| Languages | Python, HTML, CSS |
+| Tools | Git, GitHub, VS Code |
 
 ## Project structure
 
