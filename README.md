@@ -22,8 +22,7 @@ A single page portfolio showcasing my background, technical interests, activitie
 
 - Ndot headings and Geist body typography
 - Monochrome palette with red accents
-- Gentle entrance and hover animations
-- Reduced motion support
+- Static styling without animations or transitions
 - Mobile friendly layout
 - Semantic HTML and beginner friendly comments
 
@@ -40,7 +39,7 @@ A single page portfolio showcasing my background, technical interests, activitie
 ```text
 My_Portfolio/
 ├── index.html   # Page content
-├── style.css    # Layout, typography and animations
+├── style.css    # Layout and typography
 └── README.md    # Project documentation
 ```
 
