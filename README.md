@@ -4,8 +4,6 @@
 
 **Computer Science & Engineering undergraduate · Developer in progress**
 
-A full-screen personal portfolio with a monochrome, Nothing-inspired visual language and subtle red accents.
-
 [View the live portfolio](https://archismanpal07.github.io/My_Portfolio/)
 
 </div>
