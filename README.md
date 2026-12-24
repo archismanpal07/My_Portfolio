@@ -2,54 +2,43 @@
 
 # Archisman Pal
 
-**Personal portfolio · Computer Science & Engineering**
+**Computer Science & Engineering undergraduate · Developer in progress**
 
-A responsive portfolio inspired by the monochrome design of Nothing OS.
+A full-screen personal portfolio with a monochrome, Nothing-inspired visual language and subtle red accents.
 
-![HTML5](https://img.shields.io/badge/HTML5-171717?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-171717?style=flat-square&logo=css3&logoColor=white)
-![Design](https://img.shields.io/badge/Design-Nothing%20inspired-d71921?style=flat-square)
+[View the live portfolio](https://archismanpal07.github.io/My_Portfolio/)
 
 </div>
 
 ---
 
-## Overview
+## About
 
-A single page portfolio showcasing my background, technical interests, activities, and contact information. The interface uses rounded panels, dotted details, subtle red accents, and responsive layouts.
-
-## Features
-
-- Ndot headings and Geist body typography
-- Monochrome palette with red accents
-- Static styling without animations or transitions
-- Mobile friendly layout
-- Semantic HTML and beginner friendly comments
+I’m a Computer Science and Engineering undergraduate at Newton School of Technology. I’m curious about backend development, APIs, databases, and AI/ML, and I enjoy learning through technical projects and collaboration.
 
 ## Tech stack
 
-| Category | Technologies |
-| --- | --- |
-| Languages | Python, HTML, CSS |
-| Tools | Git, GitHub, VS Code |
+| Languages | Databases | Tools |
+| --- | --- | --- |
+| Python, HTML, CSS, JavaScript | MySQL | Git, GitHub, Linux, VS Code |
 
-## Project structure
+## Journey
 
-```text
-My_Portfolio/
-├── index.html   # Page content
-├── style.css    # Layout and typography
-└── README.md    # Project documentation
-```
+- **DevForge · Member, 2026–27** — Looking forward to collaborating on technical projects and learning alongside other developers.
+- **Newton School of Technology** — Undergraduate studies in Computer Science and Engineering.
+
+## Design notes
+
+- Edge-to-edge responsive sections that use the full screen width
+- Ndot display typography and Geist body text
+- Monochrome surfaces, fine dotted details, and red highlights
+- CSS motion with reduced-motion support
+- Semantic HTML, keyboard focus styles, and no JavaScript or frameworks
 
 ## Run locally
 
-1. Download or clone this repository.
-2. Open `index.html` in your browser.
-3. Edit `index.html` to change the content and `style.css` to change the design.
-
-The fonts load from online sources and fall back to system fonts when offline.
+Open index.html in a browser. The two page files work together, and the fonts load from online sources with system font fallbacks.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/archismanpal07/) · [Email](mailto:palarchisman7@gmail.com)
+[Email](mailto:palarchisman7@gmail.com) · [LinkedIn](https://www.linkedin.com/in/archismanpal07/) · [+91 86375 12172](tel:+918637512172)
