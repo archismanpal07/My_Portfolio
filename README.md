@@ -41,4 +41,4 @@ Open index.html in a browser. The two page files work together, and the fonts lo
 
 ## Contact
 
-[Email](mailto:palarchisman7@gmail.com) · [LinkedIn](https://www.linkedin.com/in/archismanpal07/) · [+91 86375 12172](tel:+918637512172)
+[Email](mailto:palarchisman7@gmail.com) · [LinkedIn](https://www.linkedin.com/in/archismanpal07/) · [GitHub](https://github.com/archismanpal07) · [+91 86375 12172](tel:+918637512172)
